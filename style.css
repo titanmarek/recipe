@@ -1,0 +1,95 @@
+.box{
+    width: 50%;
+    height: auto;
+    background-color: White;
+    justify-content: center;
+    margin: 100px auto;
+    border-radius: 20px;
+    padding: 40px
+}
+
+body{
+    background-color: rgb(243, 229, 216);
+    
+}
+
+.box img{
+    border-radius: 20px;
+    width: 100%;
+}
+
+.timetext{
+    background-color: rgb(255, 247, 252);
+    border-radius: 20px;
+    padding: 20px;
+    justify-content: center;
+    height: auto;
+}
+
+.timetext li::marker{
+    color: hsl(14, 45%, 36%);
+}
+
+h3{
+    color: rgb(118, 45, 74);
+    font-family: Outfit;
+}
+
+li{
+    
+    line-height: 1.6;
+    font-family: Outfit;
+    color: hsl(30, 10%, 34%);
+}
+
+h1{
+    font-family: Young Serif;
+    
+}
+
+p{
+    color: hsl(30, 10%, 34%);
+    font-family: Outfit;
+}
+
+h2{
+    font-family: Young Serif;
+    color: hsl(14, 45%, 36%); 
+}
+
+ul{
+    color: hsl(14, 45%, 36%)
+}
+
+li::marker {
+  color: hsl(14, 45%, 36%);
+  font-weight: bold;
+  
+}
+.Instructions{
+    padding-left: 20px;
+}
+
+.value{
+    color:hsl(14, 45%, 36%);
+}
+
+.Nutrition{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+  padding: 10px ;
+   color: hsl(30, 10%, 34%);
+    font-family: Outfit;
+}
+
+td:last-child {
+  text-align: left;
+}
+
+
+tr {
+  border-bottom: 1px solid #ccc;
+}
